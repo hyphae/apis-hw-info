@@ -1,5 +1,5 @@
 # APIS Hardware Information
-
+[![OpenSSF Scorecard](https://api.scorecard.dev/projects/github.com/hyphae/apis-hw-info/badge)](https://scorecard.dev/viewer/?uri=github.com/hyphae/apis-hw-info)
 ## Introduction
 
 APIS hardware information presented here provides information on hardware necessary for executing PP2P energy sharings using [APIS](https://github.com/hyphae/APIS), Sony CSL’s energy sharing software that enables autonomous decentralized control. The energy sharings use hardware such as actual battery systems and DC/DC converters.
